@@ -1,0 +1,285 @@
+{
+  "appgroup_id": "6968a89386b993186ef61ba5",
+  "appgroup_name": "Projektverwaltung",
+  "apps": {
+    "projektverwaltung_komplett": {
+      "app_id": "6968a87b2ebf2194325f780f",
+      "name": "Projektverwaltung Komplett",
+      "controls": {
+        "projektname": {
+          "identifier": "projektname",
+          "label": "Projektname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "projektnummer": {
+          "identifier": "projektnummer",
+          "label": "Projektnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Projektbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "startdatum": {
+          "identifier": "startdatum",
+          "label": "Startdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "enddatum": {
+          "identifier": "enddatum",
+          "label": "Enddatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "projektstatus": {
+          "identifier": "projektstatus",
+          "label": "Projektstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "planung": "Planung",
+            "in_bearbeitung": "In Bearbeitung",
+            "pausiert": "Pausiert",
+            "abgeschlossen": "Abgeschlossen",
+            "abgebrochen": "Abgebrochen"
+          }
+        },
+        "budget": {
+          "identifier": "budget",
+          "label": "Budget (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "prioritaet": {
+          "identifier": "prioritaet",
+          "label": "Priorit\u00e4t",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "niedrig": "Niedrig",
+            "mittel": "Mittel",
+            "hoch": "Hoch",
+            "kritisch": "Kritisch"
+          }
+        },
+        "verantwortlicher_vorname": {
+          "identifier": "verantwortlicher_vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "verantwortlicher_nachname": {
+          "identifier": "verantwortlicher_nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "verantwortlicher_rolle": {
+          "identifier": "verantwortlicher_rolle",
+          "label": "Rolle/Position",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "verantwortlicher_email": {
+          "identifier": "verantwortlicher_email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`)."
+        },
+        "verantwortlicher_telefon": {
+          "identifier": "verantwortlicher_telefon",
+          "label": "Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "verantwortlicher_mobil": {
+          "identifier": "verantwortlicher_mobil",
+          "label": "Mobiltelefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
+        },
+        "aufgabentitel": {
+          "identifier": "aufgabentitel",
+          "label": "Aufgabentitel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "aufgabenbeschreibung": {
+          "identifier": "aufgabenbeschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "aufgabe_zugewiesen_vorname": {
+          "identifier": "aufgabe_zugewiesen_vorname",
+          "label": "Zugewiesen an (Vorname)",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "aufgabe_zugewiesen_nachname": {
+          "identifier": "aufgabe_zugewiesen_nachname",
+          "label": "Zugewiesen an (Nachname)",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "aufgabe_prioritaet": {
+          "identifier": "aufgabe_prioritaet",
+          "label": "Priorit\u00e4t",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "niedrig": "Niedrig",
+            "mittel": "Mittel",
+            "hoch": "Hoch",
+            "kritisch": "Kritisch"
+          }
+        },
+        "faelligkeitsdatum": {
+          "identifier": "faelligkeitsdatum",
+          "label": "F\u00e4lligkeitsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        },
+        "aufgabenstatus": {
+          "identifier": "aufgabenstatus",
+          "label": "Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "offen": "Offen",
+            "in_bearbeitung": "In Bearbeitung",
+            "zur_pruefung": "Zur Pr\u00fcfung",
+            "erledigt": "Erledigt",
+            "blockiert": "Blockiert"
+          }
+        },
+        "fortschritt": {
+          "identifier": "fortschritt",
+          "label": "Fortschritt (%)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "bemerkungen": {
+          "identifier": "bemerkungen",
+          "label": "Bemerkungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "dokumentname": {
+          "identifier": "dokumentname",
+          "label": "Dokumentname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "dokumentbeschreibung": {
+          "identifier": "dokumentbeschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "kategorie": {
+          "identifier": "kategorie",
+          "label": "Kategorie",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "vertrag": "Vertrag",
+            "spezifikation": "Spezifikation",
+            "protokoll": "Protokoll",
+            "praesentation": "Pr\u00e4sentation",
+            "bericht": "Bericht",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "datei": {
+          "identifier": "datei",
+          "label": "Datei hochladen",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file. (Or `null`/`None`)\n\nThe field value will be a URL to download the file in the form `https://<hostname>/files/<app-id>/data/<record-id>/<control-identifier>/<internal-id>` or `null`."
+        },
+        "version": {
+          "identifier": "version",
+          "label": "Version",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "erstellungsdatum": {
+          "identifier": "erstellungsdatum",
+          "label": "Erstellungsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date",
+          "description": "A calendar date consisting of year, month and day. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>` or `null`.\n\nFor example: `1642-12-25`."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Projektverwaltung Komplett"
+    ]
+  }
+}
