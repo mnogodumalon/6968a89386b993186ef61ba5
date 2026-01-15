@@ -6,6 +6,14 @@
       "app_id": "6968a87b2ebf2194325f780f",
       "name": "Projektverwaltung Komplett",
       "controls": {
+        "verantwortlicher_name": {
+          "identifier": "verantwortlicher_name",
+          "label": "Name",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
         "projektname": {
           "identifier": "projektname",
           "label": "Projektname",
@@ -84,54 +92,6 @@
             "kritisch": "Kritisch"
           }
         },
-        "verantwortlicher_vorname": {
-          "identifier": "verantwortlicher_vorname",
-          "label": "Vorname",
-          "type": "string",
-          "subtype": "text",
-          "fulltype": "string/text",
-          "description": "A string value not longer than 4000 characters (or `null`)."
-        },
-        "verantwortlicher_nachname": {
-          "identifier": "verantwortlicher_nachname",
-          "label": "Nachname",
-          "type": "string",
-          "subtype": "text",
-          "fulltype": "string/text",
-          "description": "A string value not longer than 4000 characters (or `null`)."
-        },
-        "verantwortlicher_rolle": {
-          "identifier": "verantwortlicher_rolle",
-          "label": "Rolle/Position",
-          "type": "string",
-          "subtype": "text",
-          "fulltype": "string/text",
-          "description": "A string value not longer than 4000 characters (or `null`)."
-        },
-        "verantwortlicher_email": {
-          "identifier": "verantwortlicher_email",
-          "label": "E-Mail",
-          "type": "string",
-          "subtype": "email",
-          "fulltype": "string/email",
-          "description": "A valid email address (or `null`)."
-        },
-        "verantwortlicher_telefon": {
-          "identifier": "verantwortlicher_telefon",
-          "label": "Telefon",
-          "type": "string",
-          "subtype": "tel",
-          "fulltype": "string/tel",
-          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
-        },
-        "verantwortlicher_mobil": {
-          "identifier": "verantwortlicher_mobil",
-          "label": "Mobiltelefon",
-          "type": "string",
-          "subtype": "tel",
-          "fulltype": "string/tel",
-          "description": "A valid telephone number. Might include country prefix and should include area code (or `null`)."
-        },
         "aufgabentitel": {
           "identifier": "aufgabentitel",
           "label": "Aufgabentitel",
@@ -194,11 +154,11 @@
           "fulltype": "lookup/select",
           "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
           "lookup_data": {
+            "erledigt": "Erledigt",
+            "blockiert": "Blockiert",
             "offen": "Offen",
             "in_bearbeitung": "In Bearbeitung",
-            "zur_pruefung": "Zur Pr\u00fcfung",
-            "erledigt": "Erledigt",
-            "blockiert": "Blockiert"
+            "zur_pruefung": "Zur Pr\u00fcfung"
           }
         },
         "fortschritt": {

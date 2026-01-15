@@ -5,6 +5,7 @@ export interface ProjektverwaltungKomplett {
   createdat: string;
   updatedat: string | null;
   fields: {
+    verantwortlicher_name?: string;
     projektname?: string;
     projektnummer?: string;
     beschreibung?: string;
@@ -13,19 +14,13 @@ export interface ProjektverwaltungKomplett {
     projektstatus?: 'planung' | 'in_bearbeitung' | 'pausiert' | 'abgeschlossen' | 'abgebrochen';
     budget?: number;
     prioritaet?: 'niedrig' | 'mittel' | 'hoch' | 'kritisch';
-    verantwortlicher_vorname?: string;
-    verantwortlicher_nachname?: string;
-    verantwortlicher_rolle?: string;
-    verantwortlicher_email?: string;
-    verantwortlicher_telefon?: string;
-    verantwortlicher_mobil?: string;
     aufgabentitel?: string;
     aufgabenbeschreibung?: string;
     aufgabe_zugewiesen_vorname?: string;
     aufgabe_zugewiesen_nachname?: string;
     aufgabe_prioritaet?: 'niedrig' | 'mittel' | 'hoch' | 'kritisch';
     faelligkeitsdatum?: string; // Format: YYYY-MM-DD oder ISO String
-    aufgabenstatus?: 'offen' | 'in_bearbeitung' | 'zur_pruefung' | 'erledigt' | 'blockiert';
+    aufgabenstatus?: 'erledigt' | 'blockiert' | 'offen' | 'in_bearbeitung' | 'zur_pruefung';
     fortschritt?: number;
     bemerkungen?: string;
     dokumentname?: string;
